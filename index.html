@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f1">
+  <meta name="description" content="Offcut Studio is a creator-marketing studio concept for social-first campaigns, creative strategy and paid media.">
+  <title>Offcut Studio — Creator campaigns and paid media</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell masthead">
+      <a class="wordmark" href="#top" aria-label="Offcut Studio home"><span class="brand-mark" aria-hidden="true"></span>offcut<span class="wordmark-dot">.</span></a>
+      <nav id="nav-links" aria-label="Main navigation">
+        <a href="#services">Services</a><a href="#work">Work</a><a href="#studio">Studio</a>
+      </nav>
+      <a class="pill header-cta" href="#contact">Start a project</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="brand-mark small" aria-hidden="true"></span> Creator marketing &amp; paid media</p>
+        <h1 id="hero-title">We turn creator stories into <em>campaigns that sell.</em></h1>
+        <p class="hero-description">Creator partnerships, short-form production, and paid social campaigns for brands that sell online.</p>
+        <a class="pill" href="#work">Explore our work</a>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-stack">
+          <div class="portrait portrait-back" aria-hidden="true"><img id="hero-back" src="assets/squeeze.webp" alt="" width="623" height="631"></div>
+          <figure class="portrait portrait-front" id="hero-card">
+            <img id="hero-image" src="assets/hero.webp" alt="Creator in orange racing glasses against a deep blue sky" fetchpriority="high" width="623" height="631">
+            <figcaption aria-live="polite">
+              <span id="hero-title-card">Overdrive</span>
+              <span id="hero-caption">Eyewear launch concept</span>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="campaign-selector">
+          <span class="selector-label">Campaign concepts</span>
+          <div class="choices" aria-label="Choose a campaign">
+            <button type="button" data-campaign="0" aria-pressed="true">Style</button>
+            <button type="button" data-campaign="1" aria-pressed="false">Food</button>
+            <button type="button" data-campaign="2" aria-pressed="false">Lifestyle</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="concept-strip" aria-labelledby="concept-title">
+      <div class="shell concept-layout">
+        <h2 id="concept-title">Concept brands</h2>
+        <div class="concept-logos"><span class="logo-overdrive">Overdrive</span><span class="logo-squeeze">Squeeze<span>!</span></span><span class="logo-frequency">frequency<span>.</span></span><span class="logo-stride">STRIDE</span></div>
+      </div>
+    </section>
+
+    <section class="services shell section-space" id="services" aria-labelledby="services-title">
+      <div class="section-intro"><h2 id="services-title">What we do.</h2><p>From the first creative brief to the next round of paid ads.</p></div>
+      <div class="service-list">
+        <details open><summary>Creator campaigns<span aria-hidden="true"></span></summary><p>We find creators who already speak to your audience and build a brief they can make their own. You get a shortlist, creator briefs, and ready-to-run edits.</p></details>
+        <details><summary>Creative strategy<span aria-hidden="true"></span></summary><p>We turn audience research and past campaign results into a shoot plan, with a clear message, three hooks to test, and a shot list for each.</p></details>
+        <details><summary>Paid media<span aria-hidden="true"></span></summary><p>We test creative on paid social and use the results to prioritize the next edits. You get a test plan, weekly reporting, and a brief for the next round.</p></details>
+        <details><summary>Creative production<span aria-hidden="true"></span></summary><p>We make creator-led videos and product stills, then deliver platform-ready crops, captions, and cutdowns for organic and paid use.</p></details>
+      </div>
+    </section>
+
+    <section class="work-section section-space" id="work" aria-labelledby="work-title">
+      <div class="shell">
+        <div class="section-heading"><h2 id="work-title">Featured work.</h2><p>Fictional client. Three creative directions.</p></div>
+        <article class="feature">
+          <figure class="feature-art" data-treatment="0">
+            <img src="assets/squeeze.webp" alt="An orange soda can splashing beside a cut orange" width="623" height="631" loading="lazy">
+            <figcaption id="treatment-copy">Meet your afternoon squeeze.</figcaption>
+          </figure>
+          <div class="feature-body">
+            <p class="eyebrow">Squeeze! / Launch concept</p>
+            <h3>Make the fizz the hook.</h3>
+            <p>A social launch concept for a citrus soda. Each opening makes the same cold can feel worth stopping for.</p>
+            <div class="feature-options" aria-label="Choose a creative direction">
+              <button type="button" data-treatment="0" aria-pressed="true">The first sip</button>
+              <button type="button" data-treatment="1" aria-pressed="false">The close-up</button>
+              <button type="button" data-treatment="2" aria-pressed="false">The product shot</button>
+            </div>
+            <p class="treatment-note" id="treatment-note" aria-live="polite">Open on the splash, then introduce the drink as an afternoon pick-me-up.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery shell section-space" id="studio" aria-labelledby="gallery-title">
+      <div class="section-heading"><div><h2 id="gallery-title">Made for the feed.</h2><p>Short motion studies from our concept campaigns.</p></div><div class="gallery-controls"><button type="button" id="gallery-prev" aria-label="Previous gallery item">‹</button><button type="button" id="gallery-next" aria-label="Next gallery item">›</button></div></div>
+      <div class="gallery-track" id="gallery-track">
+        <button type="button" class="gallery-card" data-motion="0"><img src="assets/hero.webp" alt="" width="623" height="631" loading="lazy"><span class="gallery-meta"><span><strong>Overdrive</strong><small>Eyewear launch</small></span><span class="play-icon" aria-hidden="true">▶</span></span></button>
+        <button type="button" class="gallery-card" data-motion="1"><img src="assets/squeeze.webp" alt="" width="623" height="631" loading="lazy"><span class="gallery-meta"><span><strong>Squeeze!</strong><small>Product creative</small></span><span class="play-icon" aria-hidden="true">▶</span></span></button>
+        <button type="button" class="gallery-card" data-motion="2"><img src="assets/frequency.webp" alt="" width="623" height="631" loading="lazy"><span class="gallery-meta"><span><strong>Frequency</strong><small>Creator spotlight</small></span><span class="play-icon" aria-hidden="true">▶</span></span></button>
+        <button type="button" class="gallery-card" data-motion="3"><img src="assets/stride.webp" alt="" width="623" height="631" loading="lazy"><span class="gallery-meta"><span><strong>Stride</strong><small>Sportswear launch</small></span><span class="play-icon" aria-hidden="true">▶</span></span></button>
+      </div>
+    </section>
+
+    <section class="faq shell section-space" aria-labelledby="faq-title">
+      <div class="section-intro"><h2 id="faq-title">Before we start.</h2></div>
+      <div class="service-list">
+        <details><summary>How long does a campaign take?<span aria-hidden="true"></span></summary><p>A focused pilot can be planned in weeks. The schedule depends on creator availability, the shoot plan, and how many rounds of approval you need.</p></details>
+        <details><summary>What do I get at the end?<span aria-hidden="true"></span></summary><p>We scope deliverables up front. A typical video brief includes edited masters, shorter cuts, and captions, with usage rights agreed before production.</p></details>
+        <details><summary>Which platforms do you create for?<span aria-hidden="true"></span></summary><p>Our concept work focuses on TikTok, Instagram Reels, and YouTube Shorts, with paid social variations where the brief calls for them.</p></details>
+        <details><summary>What should I include in a brief?<span aria-hidden="true"></span></summary><p>Share the product, the audience you want to reach, the channels you care about, and what success would look like.</p></details>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-layout">
+        <div><h2 id="contact-title">Have a project in mind?</h2><p>Put the idea, audience, and goal into a brief you can share.</p></div>
+        <button class="pill pill-light" id="open-brief" type="button">Start a project</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <a class="wordmark" href="#top" aria-label="Offcut Studio home"><span class="brand-mark" aria-hidden="true"></span>offcut<span class="wordmark-dot">.</span></a>
+    <p>Offcut Studio · Concept portfolio</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <dialog class="motion-dialog" id="motion-dialog" aria-labelledby="motion-title">
+    <div class="dialog-header"><div><p class="eyebrow">Motion study</p><h2 id="motion-title"></h2></div><button class="close-button" type="button" data-close aria-label="Close preview">×</button></div>
+    <figure class="motion-preview"><img id="motion-image" alt=""><figcaption id="motion-caption"></figcaption></figure>
+    <div class="motion-controls"><button class="pill" type="button" id="motion-play">Play</button><input type="range" id="motion-progress" min="0" max="4500" value="0" step="10" aria-label="Preview position"></div>
+  </dialog>
+
+  <dialog class="brief-dialog" id="brief-dialog" aria-labelledby="brief-title">
+    <div class="dialog-header"><h2 id="brief-title">Start a project.</h2><button class="close-button" type="button" data-close aria-label="Close brief">×</button></div>
+    <p>Download the brief to share with your team.</p>
+    <form id="brief-form">
+      <label>Your name<input required name="name" autocomplete="name" maxlength="100"></label>
+      <label>Brand or company<input required name="brand" autocomplete="organization" maxlength="100"></label>
+      <label>Service<select name="service"><option>Creator campaigns</option><option>Creative strategy</option><option>Paid media</option><option>Creative production</option><option>Full campaign</option></select></label>
+      <label>What are you working on?<textarea required name="idea" rows="4" maxlength="3000"></textarea></label>
+      <button class="pill" type="submit">Download brief</button>
+      <p role="status" class="form-status" id="brief-status"></p>
+    </form>
+  </dialog>
+</body>
+</html>
+
